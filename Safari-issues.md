@@ -3,7 +3,7 @@
 - there's a js function that can polyfill for safari if it doesnt gain support in time autoResizeTextarea() in AddEntry.vue)
 
 ## cant authorize dbx on mobile
-- 'allow popups' in settinggs must be active
+- 'allow popups' in settings must be active
 - regardless, we cant yet simulate a user input to accept dialogue
 
 
