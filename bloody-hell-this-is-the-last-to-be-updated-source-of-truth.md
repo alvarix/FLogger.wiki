@@ -13,7 +13,7 @@ sequenceDiagram
     participant OpenFlogs as OpenFlogs
     
     User->>DropBoxFlogs: Selects flog file to open
-    DropBoxFlogs->>useFlogs: hi yuck: composable function: openFlog()
+    DropBoxFlogs->>useFlogs: composable function: openFlog()
     Note right of useFlogs: the openFlog() <br/>function offerend <br/>by useFlogs uses <br/>the flog source <br/>APIs to retrieve the <br/>flog data, and load <br/>it for use in the <br/>openFlogs ref
 
     useFlogs->>useDropboxFlogs: loadFlogEntries()
