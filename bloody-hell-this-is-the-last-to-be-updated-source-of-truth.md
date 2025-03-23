@@ -1,4 +1,5 @@
 ```mermaid
+%%{init: {    'theme': 'forest','themeVariables': { 'fontSize': '25px', "sectionFontSize": '25px'}}}%%
 sequenceDiagram 
     participant User as User
     participant DropBoxFlogs as DropBoxFlogs
